@@ -1,9 +1,9 @@
-基本的に GitFlow のルールに従ってブランチを管理します。
+We basically manage branches following GitFlow rules.
 
-- 次バージョンをリリースするまで develop ブランチに変更を蓄積します。
-- develop ブランチに変更を追加する際は必ず issue を立てます。
-- issue の内容に対応するブランチを develop ブランチから切ります。
-    - 命名は自由です。
-    - 基本的には `feature_***` でいいと思います。
-- develop にある程度変更が溜まったら release ブランチを作成します。
-- リリース時に develop を main にマージして tag を作成します。
+- Accumulate changes in the develop branch until the next version is released.
+- Always create an issue when adding changes to the develop branch.
+- Create a branch corresponding to the issue from the develop branch.
+    - Naming is flexible.
+    - Generally, `feature_***` is fine.
+- Create a release branch once a significant amount of changes have been accumulated in the develop branch.
+- Merge develop into main and create a tag when releasing.
